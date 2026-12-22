@@ -124,8 +124,8 @@ const PIN = () => {
         </h2>
 
         <form onSubmit={handlePin} className="w-full">
-          <div className="flex flex-col gap-3 text-base text-black mb-6">
-            <div className="flex items-center justify-between gap-6 pt-1">
+          <div className="w-full flex flex-col gap-3 text-base text-black mb-6 items-center justify-center">
+            <div className="w-full flex items-center justify-between gap-6 pt-1">
               <input
                 type="text"
                 inputMode="numeric"
