@@ -107,7 +107,7 @@ const PIN = () => {
         </div>
       )}
 
-      <div className="w-full max-w-3xl bg-white shadow-md border border-gray-200 p-6 md:p-10">
+      <div className="w-full max-w-3xl bg-white shadow-md border border-gray-200 p-6 md:p-10 flex flex-col items-center justify-center">
         <div className="w-full flex items-center justify-center">
           <img
             src="/logo.png"
