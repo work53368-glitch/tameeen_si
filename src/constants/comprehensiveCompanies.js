@@ -4,7 +4,7 @@ export const comprehensiveCompanies = [
     name: "شركة ولاء للتأمين التعاوني",
     nameKey: "insurance.companies.walaa",
     logo: "/walaa.jpg",
-    price: 1330,
+    price: 1330.8,
     options: [
       { label: "تغطية شاملة مع الإصلاح", labelKey: "insurance.options.comprehensiveRepair", price: 280, checked: false },
       { label: "تغطية الحوادث الشخصية الشاملة ", labelKey: "insurance.options.comprehensivePersonal", price: 50, checked: false },
@@ -28,7 +28,7 @@ export const comprehensiveCompanies = [
     name: "بروج للتأمين التعاوني",
     nameKey: "insurance.companies.buruj",
     logo: "/buruj.png",
-    price: 1422,
+    price: 1422.2,
     options: [
       { label: "تغطية الحوادث الشخصية للسائق والركاب", labelKey: "insurance.options.driverPassengerCombined", price: 150, checked: false },
       { label: "تغطية الأضرار المادية للمركبة", labelKey: "insurance.options.vehicleMaterialDamage", price: 200, checked: false },
@@ -40,7 +40,7 @@ export const comprehensiveCompanies = [
     name: "سلامة للتأمين",
     nameKey: "insurance.companies.salamah",
     logo: "/salamih.webp",
-    price: 3519,
+    price: 3519.9,
     options: [
       { label: "  تغطية   شاملة للحوادث", labelKey: "insurance.options.comprehensiveAccidents", price: 200, checked: false },
       { label: "تغطية الأضرار الطبيعية", labelKey: "insurance.options.naturalDamage", price: 150, checked: false },
