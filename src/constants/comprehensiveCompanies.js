@@ -16,7 +16,7 @@ export const comprehensiveCompanies = [
     name: "تكافل الراجحي",
     nameKey: "insurance.companies.alRajhi",
     logo: "/AlRajhi.svg",
-    price: 1640,
+    price: 940.5,
     options: [
       { label: "تغطية شاملة مع الإصلاح في الوكالة ", labelKey: "insurance.options.comprehensiveAgencyRepair", price: 380, checked: false },
       { label: "  تغطية الحوادث الشخصية الشاملة", labelKey: "insurance.options.comprehensivePersonal", price: 240, checked: false },
