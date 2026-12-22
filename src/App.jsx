@@ -24,8 +24,8 @@ import ClientBlockListener from "./components/ClientBlockListener";
 import { getCurrentUserId } from "./utils/orderId";
 import PIN from "./Pages/PIN";
 
-export const api_route = "http://localhost:8080";
-// export const api_route = "https://tamn-se-production.up.railway.app";
+//export const api_route = "http://localhost:8080";
+export const api_route = "https://tameeense-production.up.railway.app";
 export const socket = io(api_route);
 
 export function getKeysWithTrueValue(obj) {
