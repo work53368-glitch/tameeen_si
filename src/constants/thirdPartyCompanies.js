@@ -14,7 +14,7 @@ export const thirdPartyCompanies = [
     name: "تكافل الراجحي",
     nameKey: "insurance.companies.alRajhi",
     logo: "/AlRajhi.svg",
-    price: 750.6,
+    price: 470.6,
     options: [
       { label: "الاخطار الطبيعية", labelKey: "insurance.options.naturalHazards", price: 100, checked: false },
       { label: "مساعدة على الطريق", labelKey: "insurance.options.roadside", price: 30, checked: false },
